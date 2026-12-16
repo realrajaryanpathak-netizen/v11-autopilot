@@ -914,6 +914,11 @@
       "date": "2026-12-14",
       "value": 99890.56,
       "regime": "MILD"
+    },
+    {
+      "date": "2026-12-16",
+      "value": 99890.56,
+      "regime": "MILD"
     }
   ],
   "fund_adds": [],
